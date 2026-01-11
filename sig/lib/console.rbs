@@ -1,0 +1,7 @@
+class Console
+  ROUND_PRECISION: Integer
+
+  def process_input: { (Array[OperationInfo]) -> void } -> void
+
+  def print_output: (Array[TaxInfo]) -> void
+end

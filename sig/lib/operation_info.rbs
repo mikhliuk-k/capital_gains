@@ -1,0 +1,11 @@
+class OperationInfo
+  attr_reader type: Symbol
+  attr_reader unit_cost: BigDecimal
+  attr_reader quantity: Integer
+
+  def initialize: (type: Symbol, unit_cost: BigDecimal, quantity: Integer) -> void
+
+  def buy_type?: -> bool
+
+  def sell_type?: -> bool
+end

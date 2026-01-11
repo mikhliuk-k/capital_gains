@@ -1,0 +1,17 @@
+services:
+  capital_gains:
+    build: .
+    image: capital_gains:latest
+    stdin_open: true
+    tty: true
+    command: bin/capital_gains
+
+  unit_tests:
+    build: .
+    image: capital_gains:latest
+    command: rspec spec/unit/
+
+  integration_tests:
+    build: .
+    image: capital_gains:latest
+    command: rspec spec/integration/

@@ -1,0 +1,5 @@
+class TaxInfo
+  attr_reader tax: BigDecimal
+
+  def initialize: (tax: BigDecimal) -> void
+end

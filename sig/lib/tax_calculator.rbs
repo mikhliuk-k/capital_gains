@@ -1,0 +1,12 @@
+class TaxCalculator
+  TAX_THRESHOLD: Integer
+  TAX_RATE: BigDecimal
+
+  def initialize: -> void
+
+  @quantity: Integer
+  @avg_cost: BigDecimal
+  @loss: BigDecimal
+
+  def calculate: (Array[OperationInfo] operations) -> Array[TaxInfo]
+end

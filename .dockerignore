@@ -1,0 +1,9 @@
+*
+!/bin/
+!/lib/
+!/spec/
+!.rspec
+!boot.rb
+!capital_gains.rb
+!Gemfile
+!Gemfile.lock
